@@ -1,0 +1,14 @@
+Functional requirements:
+
+- User can add a note
+- User can view all notes
+- User can search notes by keyword
+- User can delete a note
+- Notes are saved persistently
+
+Non-Functional requirements:
+
+Must be POSIX-compliant (use /bin/sh)
+Must run in terminal
+Must not require external dependencies
+Must be easy to use

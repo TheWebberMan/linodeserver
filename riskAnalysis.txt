@@ -1,0 +1,6 @@
+Risk	                Description               	Solution
+
+- File corruption       - Notes file could break    - Use simple format (1 line per note)
+- User input errors     - Empty input              	- Validate input
+- File missing	        - Notes file doesn’t exist	- Create it automatically
+- Special characters    - Could break parsing     	- Treat everything as plain text
